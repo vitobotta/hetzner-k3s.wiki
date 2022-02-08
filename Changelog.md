@@ -1,5 +1,4 @@
-Welcome to the hetzner-k3s wiki!
-- 0.5.2
+- 0.5.2, Feb 8, 2022
   - Ensure that in a HA cluster the nodes connect to the load balancer for the API server, instead of the first master
 
 - 0.5.1
