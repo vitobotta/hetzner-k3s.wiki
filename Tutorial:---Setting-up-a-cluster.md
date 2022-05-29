@@ -291,7 +291,7 @@ To simplify everything, in the case of Nginx...
 ```bash
 kubectl get service [serviceName] -A or -n [nameSpace]
 kubectl get ingress [ingressName] -A or -n [nameSpace]
-kubectl get ingress [podName] -A or -n [nameSpace]
+kubectl get pod [podName] -A or -n [nameSpace]
 kubectl get all -A
 kubectl get events -A
 helm ls -A
