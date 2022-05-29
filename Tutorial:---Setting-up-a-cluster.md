@@ -287,6 +287,8 @@ To simplify everything, in the case of Nginx...
 - Ingress Controller consists of a Pod and a Service. The Pod runs the Controller, which constantly polls the /ingresses endpoint on the API server of your cluster for updates to available Ingress Resources.
 
 ## Useful commands
+
+```bash
 kubectl get service [serviceName] -A or -n [nameSpace]
 kubectl get ingress [ingressName] -A or -n [nameSpace]
 kubectl get ingress [podName] -A or -n [nameSpace]
@@ -299,8 +301,8 @@ kubectl describe ingress -A
 kubectl describe svc -n ingress-nginx
 kubectl delete configmap nginx-config -n ingress-nginx
 kubectl rollout restart deployment -n NAMESPACE_OF_YOUR_APP
-
-`kubectl get all -A` does not include "ingress", as a result you need to use `kubectl get ing -A`
+kubectl get all -A` does not include "ingress", as a result you need to use `kubectl get ing -A
+```
 
 ##  Useful links
 Cheat Sheet - https://kubernetes.io/docs/reference/kubectl/cheatsheet/
