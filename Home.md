@@ -1,1 +1,1 @@
-Welcome to the hetzner-k3s wiki!
+Full documentation [here](https://vitobotta.github.io/hetzner-k3s/).
